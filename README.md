@@ -1,4 +1,4 @@
-# LogGTC
+# GraLAD
 
 ## Repository Structure
 
